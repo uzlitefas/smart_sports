@@ -1,14 +1,18 @@
-import Hero from "@/components/sections/Hero";
+import Footer from "@/components/sections/Footer";
 import Navbar from "@/components/sections/Navbar";
+import { Outlet } from "react-router-dom";
 
 
-const Home = () => {
+const OutletHome = () => {
   return (
     <div className="bg-black text-white">
       <Navbar/>
-      <Hero/>
+      <main>
+        <Outlet/>
+      </main>
+      <Footer/>
     </div>
   );
 };
 
-export default Home;
+export default OutletHome;

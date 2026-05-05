@@ -5,11 +5,14 @@ import { BrowserRouter } from "react-router-dom";
 import "./index.css";
 
 import App from "./App.tsx";
+import { ThemeProvider } from "./components/providers/theme-provider.tsx";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <BrowserRouter>
-      <App />
-    </BrowserRouter>
+    <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>{" "}
+    </ThemeProvider>
   </StrictMode>,
 );
