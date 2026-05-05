@@ -12,7 +12,6 @@ import Contact from "./components/sections/Contact";
 import Tournaments from "./components/sections/Tournaments";
 import Ranking from "./components/sections/Ranking";
 import Sports from "./components/sections/Sports";
-import SportsSection from "./components/sections/SportsSection";
 import TournamentDetail from "./components/sections/TournamentDetail";
 import SportDetails from "./components/sections/SportsDetail";
 

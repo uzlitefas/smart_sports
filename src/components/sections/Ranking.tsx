@@ -6,7 +6,6 @@ import {
   ArrowDown,
   ArrowUp,
   Activity,
-  Target,
   Zap,
   ChevronRight,
 } from "lucide-react";

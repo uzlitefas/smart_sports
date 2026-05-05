@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { Laptop, Menu, Zap, Shield, Sparkles } from "lucide-react";
 
 // UI Komponentlar (Shadcn)

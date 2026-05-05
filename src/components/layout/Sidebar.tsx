@@ -1,7 +1,6 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { 
-  LayoutDashboard, Users, TrendingUp, Calendar, 
-  Settings, LogOut, ClipboardList, Target, 
+  LayoutDashboard, Users, TrendingUp, Calendar,  LogOut, ClipboardList, Target, 
   ChevronRight, ChevronLeft, Menu, X
 } from "lucide-react";
 import { Link, useLocation, useNavigate } from "react-router-dom";

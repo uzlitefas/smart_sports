@@ -1,5 +1,5 @@
 import { Card } from "@/components/ui/card";
-import { ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, PieChart, Pie, Cell } from 'recharts';
+import { ResponsiveContainer, LineChart, Line, XAxis, CartesianGrid, Tooltip, Legend, PieChart, Pie, Cell } from 'recharts';
 
 const data = [
   { name: 'Dush', fizika: 85, texnika: 70 },
@@ -41,7 +41,7 @@ const Analytics = () => (
           <ResponsiveContainer width="100%" height="100%">
             <PieChart>
               <Pie data={pieData} innerRadius={80} outerRadius={120} paddingAngle={5} dataKey="value">
-                {pieData.map((entry, index) => <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />)}
+                {pieData.map((_, index) => <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />)}
               </Pie>
               <Tooltip />
             </PieChart>

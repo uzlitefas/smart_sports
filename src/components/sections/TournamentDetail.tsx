@@ -1,5 +1,4 @@
-import { useState } from "react";
-import { useParams, Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
@@ -74,8 +73,7 @@ const sportTournamentData = {
 };
 
 const TournamentDetail = () => {
-  const { id } = useParams();
-  const [tournament, setTournament] = useState(sportTournamentData);
+  const tournament = sportTournamentData
 
   return (
     <div className="min-h-screen bg-background text-foreground pb-20">

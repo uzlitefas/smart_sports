@@ -4,7 +4,6 @@ import {
   Trophy,
   Users,
   ArrowLeft,
-  Calendar,
   ShieldCheck,
   Info,
   Activity,

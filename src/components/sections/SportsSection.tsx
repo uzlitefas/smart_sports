@@ -8,6 +8,20 @@ import {
   Zap,
 } from "lucide-react";
 
+export type Sport = {
+  id: number;
+  name: string;
+  image: string;
+  tournaments: number;
+  players: string;
+  metric: string;
+};
+
+export type SportCardProps = {
+  sport: Sport;
+  index: number;
+};
+
 const sportsData = [
   {
     id: 1,
@@ -47,7 +61,7 @@ const sportsData = [
   },
 ];
 
-const SportCard = ({ sport, index }) => {
+const SportCard = ({ sport, index }: SportCardProps) => {
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}

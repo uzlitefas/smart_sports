@@ -1,5 +1,5 @@
 import { Card } from "@/components/ui/card";
-import { FileText, Download, Share2, Mail } from "lucide-react";
+import { FileText, Download, Share2 } from "lucide-react";
 
 const Reports = () => (
   <div className="space-y-6">

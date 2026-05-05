@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { 
-  TrendingUp, Users, Activity, Trophy, 
-  ArrowUpRight, MoreVertical, Zap, Star
+  TrendingUp, Users, Trophy, 
+  ArrowUpRight, Zap, Star
 } from "lucide-react";
 import { 
   AreaChart, Area, XAxis, YAxis, CartesianGrid, 

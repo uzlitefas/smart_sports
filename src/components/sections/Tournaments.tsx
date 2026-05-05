@@ -14,8 +14,25 @@ import {
   ChevronRight,
 } from "lucide-react";
 
+export type TournamentStatus = "live" | "upcoming" | "registration";
+
+export type Tournament = {
+  id: number;
+  title: string;
+  sport: string;
+  status: TournamentStatus;
+  startDate: string;
+  location: string;
+  teams: number;
+  prize: string;
+  image: string;
+};
+
+export type TournamentCardProps = {
+  tournament: Tournament;
+};
 // Haqiqiy sport turnirlari ma'lumotlari
-const sportsData = [
+const sportsData: Tournament[] = [
   {
     id: 1,
     title: "O'zbekiston Superligasi",
@@ -72,7 +89,7 @@ const statusStyle = {
   registration: "bg-emerald-600 text-white border-none",
 };
 
-const TournamentCard = ({ tournament }) => (
+const TournamentCard = ({ tournament }: TournamentCardProps) => (
   <motion.div
     layout
     initial={{ opacity: 0, y: 20 }}

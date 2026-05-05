@@ -1,6 +1,6 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import {
-  Bell, Search, Plus, Command, Moon, Sun,
+  Bell, Search, Command, Moon, Sun,
   ChevronDown, LayoutGrid, Zap, Settings,
   LogOut, User, Sparkles
 } from "lucide-react";

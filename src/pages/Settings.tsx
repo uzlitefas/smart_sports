@@ -1,7 +1,6 @@
-import React from "react";
 import { 
-  User, Lock, Bell, Globe, 
-  Save, ShieldCheck, LogOut 
+  User, Lock, Bell, 
+  Save, ShieldCheck, 
 } from "lucide-react";
 
 // Shadcn UI komponentlari

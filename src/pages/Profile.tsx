@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { 
-  User, Mail, Phone, MapPin, Camera, 
-  ShieldCheck, Smartphone, Globe, Save 
+  User, Camera, 
+  ShieldCheck, Smartphone,  Save 
 } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";

@@ -31,8 +31,8 @@ const Auth = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    localStorage.setItem("isAuth", "true");
-    navigate("/dashboard");
+    localStorage.setItem("auth", "true");
+    navigate("/dashboard", { replace: true });
   };
 
   return (

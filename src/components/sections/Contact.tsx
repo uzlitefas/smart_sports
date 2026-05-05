@@ -26,7 +26,6 @@ import {
   FormLabel,
   FormMessage,
 } from "@/components/ui/form";
-import { useToast } from "@/hooks/use-toast";
 import {
   Mail,
   MapPin,
@@ -49,7 +48,6 @@ const formSchema = z.object({
 });
 
 const Contact = () => {
-  const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const form = useForm<z.infer<typeof formSchema>>({
@@ -71,10 +69,7 @@ const Contact = () => {
       setIsSubmitting(false);
       form.reset();
 
-      toast({
-        title: "Xabar yuborildi!",
-        description: "Tez orada siz bilan bog‘lanamiz.",
-      });
+      alert("Xabaringiz yuborildi! Tez orada siz bilan bog‘lanamiz.");
     }, 1500);
   }
 
