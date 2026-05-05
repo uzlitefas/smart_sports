@@ -101,7 +101,7 @@ const features = [
             <span className="text-transparent bg-clip-text bg-gradient-to-b from-green-400 to-green-600 italic">
               INTELLEKT
             </span>{" "}
-            BOSHQRAR
+            BOSHQARAR
           </motion.h1>
 
           <motion.p
